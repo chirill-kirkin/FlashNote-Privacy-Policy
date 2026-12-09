@@ -1,0 +1,93 @@
+/* Colors, spacing and radii mirror FlashNote/DesignSystem. */
+:root {
+  --surface-base: #F2F2F7;
+  --surface-card: #FFFFFF;
+  --separator-line: #C6C6C8;
+  --ink: #000000;
+  --ink-secondary: #6C6C70;
+  --accent: #1F5FC4;
+  --rec-ink: #C4161C;
+
+  --spacing-s: 8px;
+  --spacing-m: 12px;
+  --spacing-l: 16px;
+  --spacing-xl: 20px;
+  --spacing-xxl: 24px;
+  --spacing-xxxl: 32px;
+  --spacing-xxxxl: 48px;
+  --radius-group: 26px;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --surface-base: #000000;
+    --surface-card: #1C1C1E;
+    --separator-line: #38383A;
+    --ink: #FFFFFF;
+    --ink-secondary: #AEAEB2;
+    --accent: #7AA7FF;
+    --rec-ink: #FF6961;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--surface-base);
+  color: var(--ink);
+  font: 17px/1.5 -apple-system, BlinkMacSystemFont, "SF Pro Text", system-ui, sans-serif;
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  max-width: 680px;
+  margin: 0 auto;
+  padding: var(--spacing-xxxxl) var(--spacing-xl) var(--spacing-xxxxl);
+}
+
+header { margin-bottom: var(--spacing-xxl); }
+
+.eyebrow {
+  margin: 0 0 var(--spacing-s);
+  color: var(--rec-ink);
+  font-size: 15px;
+  font-weight: 600;
+}
+
+h1 {
+  margin: 0;
+  font-family: -apple-system, BlinkMacSystemFont, "SF Pro Display", system-ui, sans-serif;
+  font-size: 34px;
+  line-height: 41px;
+  font-weight: 700;
+}
+
+.meta {
+  margin: var(--spacing-s) 0 0;
+  color: var(--ink-secondary);
+  font-size: 15px;
+}
+
+h2 {
+  margin: 0 0 var(--spacing-s);
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 600;
+}
+
+section { margin-top: var(--spacing-xxxl); }
+
+p, ul { margin: 0 0 var(--spacing-m); }
+ul { padding-left: var(--spacing-xl); }
+li + li { margin-top: var(--spacing-s); }
+
+.card {
+  background: var(--surface-card);
+  border-radius: var(--radius-group);
+  padding: var(--spacing-xl) var(--spacing-xxl);
+}
+
+.card ul:last-child, section p:last-child { margin-bottom: 0; }
+
+a { color: var(--accent); }
