@@ -1,2 +1,7 @@
+# This repository publishes only the privacy policy site; working documents stay local.
+/*
+!/.gitignore
+!/.nojekyll
+!/legal.css
+!/privacy/
 .DS_Store
-app-store-description.md
