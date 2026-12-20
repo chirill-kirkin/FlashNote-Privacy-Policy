@@ -12,7 +12,7 @@
   <header>
     <p class="eyebrow">FlashNote</p>
     <h1>Privacy Policy</h1>
-    <p class="meta">Effective December 7, 2026</p>
+    <p class="meta">Effective December 20, 2026</p>
   </header>
 
   <section>
@@ -21,7 +21,7 @@
 
   <section>
     <h2>Information Collection and Use</h2>
-    <p>The Service Provider does not run servers that receive your data, and the Application has no accounts: it does not ask for your name, email address or other personal information. The Application does not collect analytics, advertising identifiers, your location or crash reports, and we do not use your information for marketing or send you notices.</p>
+    <p>The Application has no sign-up: it does not ask for your name, email address or other personal information. The Application does not collect analytics, advertising identifiers, your location or crash reports, and we do not use your information for marketing or send you notices.</p>
     <p>The Application keeps the following on your device:</p>
     <ul>
       <li><strong>Voice recordings</strong> you make in the Application.</li>
@@ -29,20 +29,28 @@
       <li><strong>Usage counters</strong>: how many voice notes you recorded today and for how long, used to apply the Free plan limits.</li>
     </ul>
     <p>This data is stored in the Application's private storage on your iPhone and shared only with the Application's own widgets on the same device.</p>
-    <p>The Application uses AI features. By default they run in the cloud: the audio of your recordings and the text of your transcripts and notes are sent from your device directly to the third-party AI providers listed below to produce transcripts, summaries, tasks and reminders. These requests do not pass through the Service Provider's servers. Where your iPhone supports it, you can choose to process your data on the device instead, in which case it does not leave your iPhone.</p>
+    <p>The Application uses AI features. By default they run in the cloud: the audio of your recordings and the text of your transcripts and notes are sent to the third-party AI providers listed below to produce transcripts, summaries, tasks and reminders. These requests go through the Service Provider's server, which adds the Service Provider's credentials, forwards each request to the provider and returns the result to your device. The server does not store your recordings, transcripts or notes. For live text during a recording, the server only gives your device a short-lived access key, and the device then sends the audio directly to ElevenLabs. Where your iPhone supports it, you can choose to process your data on the device instead, in which case it does not leave your iPhone and the Application does not contact the Service Provider's server.</p>
+    <p>To keep the server for the Application only, the server stores, for each Apple Account that uses the Application's cloud features:</p>
+    <ul>
+      <li><strong>An app transaction identifier</strong>: a number Apple assigns to your download of the Application. It is the same on all your devices and after reinstalling, and it does not reveal your name, email address or Apple Account details.</li>
+      <li><strong>Device keys</strong>: for each of your devices, the public part of a key created on the device with Apple's App Attest service, the time it was last used and a counter. The keys let the server check that requests come from a genuine copy of the Application and do not identify you or your device by themselves.</li>
+    </ul>
+    <p>The server also keeps technical logs of the requests it receives: your IP address, the time, the address and type of the request, its headers and the result. The logs do not contain your recordings, transcripts or notes. They are used to run the server and to prevent abuse.</p>
     <p>The Application asks for access to the microphone to record your voice. Notification permission, if you grant it, is used for reminders from your notes.</p>
   </section>
 
   <section>
     <h2>Third Party Access</h2>
-    <p>The Application sends your data to the third-party AI providers described in the next section and does not send it to the Service Provider. It contains no third-party analytics, advertising, crash reporting or tracking services.</p>
+    <p>The Application sends your data to the third-party AI providers described in the next section, through the Service Provider's server described above. It contains no third-party analytics, advertising, crash reporting or tracking services.</p>
+    <p>The Service Provider's server runs on <strong>Cloudflare</strong>, which hosts it and processes the requests and logs described above on the Service Provider's behalf. Cloudflare's handling of data is described in the <a href="https://www.cloudflare.com/privacypolicy/">Cloudflare Privacy Policy</a>.</p>
     <p>Other outside services involved are provided by Apple:</p>
     <ul>
       <li><strong>App Store</strong>: handles purchases of FlashNote Pro. Apple processes your payment; the Service Provider never receives your name, payment details or Apple Account information. The Application only checks with the App Store whether your subscription is active.</li>
+      <li><strong>App Attest and app transaction</strong>: before using the cloud features, the Application asks Apple to confirm that it is a genuine copy installed from the App Store, and receives from the App Store the app transaction identifier described above. The Application sends both confirmations to the Service Provider's server.</li>
       <li><strong>On-device models</strong>: if you use on-device processing, iOS may download Apple's speech model for your language. The download is handled by Apple and does not include your recordings or notes.</li>
     </ul>
     <p>Apple's handling of data is described in <a href="https://www.apple.com/legal/privacy/">Apple's Privacy Policy</a>.</p>
-    <p>Because the Service Provider does not receive your notes or recordings, it has none to disclose in response to a legal request or to protect rights or safety. The AI providers below act under their own policies and legal obligations.</p>
+    <p>Because the Service Provider does not keep your notes or recordings, it has none to disclose in response to a legal request or to protect rights or safety. It may disclose the identifiers and logs described above where the law requires it. The AI providers below act under their own policies and legal obligations.</p>
   </section>
 
   <section>
@@ -53,7 +61,7 @@
       <li><strong>Anthropic (Claude)</strong>: receives the text of your transcripts and notes.</li>
     </ul>
     <p>The Service Provider uses zero data retention with these providers: they process your audio and text to return a result and do not store them afterwards, except where the law requires it.</p>
-    <p>Because the requests are made directly from your device, these providers also receive technical information such as your IP address. Their handling of data is also described in their own policies: <a href="https://elevenlabs.io/privacy-policy">ElevenLabs Privacy Policy</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>. Your data is not sent to them if you choose on-device processing.</p>
+    <p>Transcription of recordings and the processing of text are sent to these providers by the Service Provider's server, so they see the server's address rather than yours. For live text, your device connects to ElevenLabs directly, so ElevenLabs also receives technical information such as your IP address. Their handling of data is also described in their own policies: <a href="https://elevenlabs.io/privacy-policy">ElevenLabs Privacy Policy</a>, <a href="https://www.anthropic.com/legal/privacy">Anthropic Privacy Policy</a>. Your data is not sent to them if you choose on-device processing.</p>
     <p>Please do not record or write anything you do not want sent to these providers.</p>
   </section>
 
@@ -64,24 +72,25 @@
 
   <section>
     <h2>Opt-Out Rights</h2>
-    <p>You can stop all use of the Application by uninstalling it, which removes its data from your iPhone. To keep your recordings and notes off third-party servers, choose on-device processing where your iPhone supports it. You can also turn off microphone or notification access at any time in the Settings app; without microphone access you can still write text notes. The Home Screen widget can show your recent notes, so anyone who can see your Home Screen may see them; you can remove the widget at any time.</p>
+    <p>You can stop all use of the Application by uninstalling it, which removes its data from your iPhone. To keep your recordings and notes off the Service Provider's and third-party servers, choose on-device processing where your iPhone supports it. You can also turn off microphone or notification access at any time in the Settings app; without microphone access you can still write text notes. The Home Screen widget can show your recent notes, so anyone who can see your Home Screen may see them; you can remove the widget at any time.</p>
   </section>
 
   <section>
     <h2>Data Retention Policy</h2>
-    <p>Your recordings and notes stay on your device until you delete them. You can delete any note, together with its recording, in the Application, and uninstalling the Application removes all of its data from your iPhone. The Service Provider holds no copy, so there is nothing to delete on our side.</p>
+    <p>Your recordings and notes stay on your device until you delete them. You can delete any note, together with its recording, in the Application, and uninstalling the Application removes all of its data from your iPhone. The Service Provider holds no copy of them.</p>
+    <p>On the Service Provider's server, a device key is deleted 30 days after it was last used, and the app transaction identifier is deleted together with the last key of your Apple Account. If you stop using the Application's cloud features, both are therefore gone within 30 days. Request logs are kept for up to 7 days and then deleted. The identifier and keys are pseudonymous: the Service Provider cannot tell which of them belong to you, so it cannot find or delete them on request before that.</p>
     <p>Under zero data retention, ElevenLabs and Anthropic do not store the audio and text you send them after processing, except where the law requires it, so deleting a note in the Application leaves nothing to delete with them.</p>
     <p>Like other app data, your notes and recordings may be included in your iPhone's iCloud or computer backups if you have backups turned on. Those backups are managed by Apple or by you, not by the Service Provider.</p>
   </section>
 
   <section>
     <h2>Children</h2>
-    <p>The Application is not directed at children under 13, and the Service Provider does not knowingly collect data from them or receive any data from the Application. If you are a parent or guardian and believe a child has used the Application, please contact us at <a href="mailto:pepesoft.support@pm.me">pepesoft.support@pm.me</a>.</p>
+    <p>The Application is not directed at children under 13, and the Service Provider does not knowingly collect data from them. If you are a parent or guardian and believe a child has used the Application, please contact us at <a href="mailto:pepesoft.support@pm.me">pepesoft.support@pm.me</a>.</p>
   </section>
 
   <section>
     <h2>Security</h2>
-    <p>Your notes and recordings are kept in the Application's private storage on your iPhone and are protected by the security features of iOS, such as your passcode. Data sent to the AI providers is transmitted from your device to them over the internet; its handling there is governed by the providers' own safeguards.</p>
+    <p>Your notes and recordings are kept in the Application's private storage on your iPhone and are protected by the security features of iOS, such as your passcode. Data sent to the Service Provider's server and to the AI providers is encrypted in transit (HTTPS). The server passes your recordings and text on without storing them; their handling at the AI providers is governed by the providers' own safeguards.</p>
   </section>
 
   <section>
